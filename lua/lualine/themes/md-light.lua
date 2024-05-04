@@ -2,7 +2,8 @@ return {
   normal = {
     a = { fg = "#EEEEEE", bg = "#1E88E5" },
     b = { fg = "#424242", bg = "#BDBDBD" },
-    c = { fg = "#BDBDBD", bg = "#E0E0E0" },
+    c = { fg = "#424242", bg = "#E0E0E0" },
+    x = { fg = "#BDBDBD", bg = "#E0E0E0" },
   },
   insert = { a = { fg = "#EEEEEE", bg = "#43A047" } },
   visual = { a = { fg = "#EEEEEE", bg = "#BA68C8" } },
