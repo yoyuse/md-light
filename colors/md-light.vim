@@ -25,6 +25,7 @@ hi! Directory ctermfg=32 guifg=#1E88E5
 hi! DiffAdd ctermbg=252 ctermfg=238 guibg=#C8E6C9 guifg=#424242
 hi! DiffChange ctermbg=182 ctermfg=238 guibg=#E1BEE7 guifg=#424242
 hi! DiffDelete cterm=NONE ctermbg=218 ctermfg=238 gui=NONE guibg=#F8BBD0 guifg=#424242
+hi! DiffText ctermbg=176 ctermfg=238 guibg=#CE93D8 guifg=#424242
 hi! EndOfBuffer ctermfg=254 guifg=#E0E0E0
 hi! TermCursorNC ctermbg=254 ctermfg=231 guibg=#E0E0E0 guifg=#FFFFFF
 hi! ErrorMsg ctermbg=NONE ctermfg=204 guibg=NONE guifg=#EC407A
