@@ -11,6 +11,8 @@ endif
 
 let g:colors_name = 'md-light'
 
+let g:md_light_italic = get(g:, "md_light_italic", (has("gui_running") || $TERM_ITALICS == "true"))
+let s:italic = (g:md_light_italic == 0) ? "NONE" : "italic"
 
 hi! ColorColumn ctermbg=255 guibg=#EEEEEE
 hi! Conceal ctermbg=255 guibg=#EEEEEE
@@ -61,7 +63,8 @@ hi! VisualNOS ctermbg=254 guibg=#E0E0E0
 hi! WarningMsg ctermbg=NONE ctermfg=203 guibg=NONE guifg=#FF7043
 hi! Whitespace ctermfg=254 guifg=#E0E0E0
 hi! WildMenu ctermbg=182 ctermfg=238 guibg=#E1BEE7 guifg=#424242
-hi! Comment ctermfg=250 guifg=#BDBDBD
+" hi! Comment ctermfg=250 guifg=#BDBDBD
+exec "hi! Comment ctermfg=250 guifg=#BDBDBD gui=italic cterm=" .. s:italic
 hi! Constant ctermfg=37 guifg=#00ACC1
 hi! Identifier ctermfg=32 guifg=#1E88E5
 hi! Statement cterm=NONE ctermfg=134 gui=NONE guifg=#BA68C8
