@@ -9,6 +9,7 @@ return {
   visual = { a = { fg = "#EEEEEE", bg = "#BA68C8" } },
   replace = { a = { fg = "#EEEEEE", bg = "#EC407A" } },
   command = { a = { fg = "#EEEEEE", bg = "#00ACC1" } },
+  terminal = { a = { fg = "#EEEEEE", bg = "#43A047" } },
   inactive = {
     a = { fg = "#BDBDBD", bg = "E0E0E0" },
     b = { fg = "#BDBDBD", bg = "E0E0E0" },
