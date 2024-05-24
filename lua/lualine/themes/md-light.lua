@@ -11,8 +11,8 @@ return {
   command = { a = { fg = "#EEEEEE", bg = "#00ACC1" } },
   terminal = { a = { fg = "#EEEEEE", bg = "#43A047" } },
   inactive = {
-    a = { fg = "#BDBDBD", bg = "E0E0E0" },
-    b = { fg = "#BDBDBD", bg = "E0E0E0" },
-    c = { fg = "#BDBDBD", bg = "E0E0E0" },
+    a = { fg = "#BDBDBD", bg = "#E0E0E0" },
+    b = { fg = "#BDBDBD", bg = "#E0E0E0" },
+    c = { fg = "#BDBDBD", bg = "#E0E0E0" },
   },
 }
