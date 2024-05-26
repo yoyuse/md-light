@@ -109,3 +109,5 @@ hi! link markdownCode Special
 hi! link markdownCodeDelimiter Special
 hi! link markdownHeadingDelimiter Comment
 hi! link markdownRule Comment
+hi! link StatusLineTerm StatusLine
+hi! link StatusLineTermNC StatusLineNC
