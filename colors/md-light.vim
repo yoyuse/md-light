@@ -44,7 +44,8 @@ hi! Normal ctermbg=231 ctermfg=238 guibg=#FFFFFF guifg=#424242
 hi! Pmenu ctermbg=254 ctermfg=238 guibg=#E0E0E0 guifg=#424242
 hi! PmenuSel ctermbg=182 ctermfg=238 guibg=#E1BEE7 guifg=#424242
 hi! PmenuSbar ctermbg=250 guibg=#BDBDBD
-hi! PmenuThumb ctermbg=204 guibg=#EC407A
+" hi! PmenuThumb ctermbg=204 guibg=#EC407A
+hi! PmenuThumb ctermbg=204 guibg=#BA68C8
 hi! Question ctermfg=71 guifg=#43A047
 hi! QuickFixLine ctermbg=254 guibg=#E0E0E0
 hi! Search ctermbg=222 guibg=#FFE082
