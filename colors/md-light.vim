@@ -112,3 +112,49 @@ hi! link markdownHeadingDelimiter Comment
 hi! link markdownRule Comment
 hi! link StatusLineTerm StatusLine
 hi! link StatusLineTermNC StatusLineNC
+
+hi! link String Constant
+hi! link Function Identifier
+hi! link Operator Statement
+" hi! link Delimiter Special
+hi! link Added diffAdded
+hi! link Removed diffRemoved
+hi! Changed cterm=NONE ctermfg=134 gui=NONE guifg=#BA68C8
+hi! link CurSearch Search
+hi! OkMsg ctermfg=32 guifg=#1E88E5
+hi! WarningMsg ctermfg=208 guifg=#FB8C00
+hi! WinSeparator ctermbg=254 ctermfg=254 guibg=#E0E0E0 guifg=#E0E0E0
+hi! link Substitute Search
+hi! link MsgArea Normal
+hi! link MsgSeparator StatusLine
+hi! link NormalFloat Pmenu
+hi! link FloatBorder WinSeparator
+hi! FloatShadow ctermbg=247 guibg=#9E9E9E
+hi! link FloatShadowThrough Normal
+hi! link FloatTitle title
+hi! link FloatFooter FloatTitle
+hi! link NormalNC Normal
+hi! Pmenu ctermbg=254 ctermfg=238 guibg=#E0E0E0 guifg=#424242
+hi! PmenuSel cterm=NONE ctermbg=182 ctermfg=238 gui=NONE guibg=#E1BEE7 guifg=#424242
+hi! link PmenuKind Pmenu
+hi! link PmenuKindSel PmenuSel
+hi! link PmenuExtra Pmenu
+hi! link PmenuExtraSel PmenuSel
+hi! PmenuThumb ctermbg=134 guibg=#BA68C8
+hi! PmenuMatch cterm=bold gui=bold
+hi! link PmenuMatchSel PmenuMatch
+hi! link PmenuBorder Pmenu
+hi! PmenuShadow ctermbg=247 guibg=#9E9E9E
+hi! link PmenuShadowThrough Pmenu
+hi! link ComplMatchIns Normal
+hi! PreInsert ctermfg=71 guifg=#43A047
+hi! ComplHint ctermfg=254 guifg=#E0E0E0
+hi! link ComplHintMore PreInsert
+hi! QuickFixLine ctermbg=254 ctermfg=37 guibg=#E0E0E0 guifg=#00ACC1
+hi! SnippetTabstop ctermbg=153 guibg=#BBDEFB
+hi! link SnippetTabstopActive Normal
+hi! link StatusLineTerm StatusLine
+hi! link StatusLineTermNC StatusLineNC
+hi! Whitespace cterm=NONE ctermfg=254 gui=NONE guifg=#E0E0E0
+hi! WinBar cterm=bold ctermbg=254 ctermfg=238 gui=bold guibg=#E0E0E0 guifg=#424242
+hi! WinBarNC cterm=NONE ctermbg=254 ctermfg=238 gui=NONE guibg=#E0E0E0 guifg=#424242
